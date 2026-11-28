@@ -5,7 +5,29 @@
 
 ## Verse 1
 
-["Hey, Nate, how's life?"
+[]
+
+## Verse 2
+
+[Masukkan bait kedua]
+
+## Chorus
+
+[Masukkan bagian chorus]
+
+## Verse 3
+
+[Masukkan bait berikutnya]
+
+## Bridge
+
+[Masukkan bagian bridge]
+
+## Outro
+
+[Masukkan bagian penutup]
+
+"Hey, Nate, how's life?"
 I don't know, it's alright
 I've been dealin' with some things like every human being
 And really didn't sleep much last night (last night)
@@ -95,24 +117,4 @@ Look at me, everybody, I'm smilin' big
 On a road right now that I can't predict
 Tell me, "Tone that down, " but I can't resist
 Y'all know that sound, better raise your fist
-The search begins, I'm back, so enjoy the trip, huh]
-
-## Verse 2
-
-[Masukkan bait kedua]
-
-## Chorus
-
-[Masukkan bagian chorus]
-
-## Verse 3
-
-[Masukkan bait berikutnya]
-
-## Bridge
-
-[Masukkan bagian bridge]
-
-## Outro
-
-[Masukkan bagian penutup]
+The search begins, I'm back, so enjoy the trip, huh
